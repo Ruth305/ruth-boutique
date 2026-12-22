@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panier | Ruth Accessoires et Boutiques</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Mon panier</h1><div id="panier"></div>
+<form id="commande"><h2>Passer commande</h2><input name="nom" placeholder="Nom complet" required><input name="telephone" type="tel" placeholder="Téléphone" required><input name="email" type="email" placeholder="E-mail" required><input name="adresse" placeholder="Adresse de livraison" required>
+<select name="paiement"><option>MonCash (démo)</option><option>NatCash (démo)</option><option>À la livraison</option></select><p>Démonstration : aucun argent n’est prélevé.</p><button>Commander</button></form>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script src="js/config.js"></script><script src="js/commun.js"></script>
+<script src="js/panier.js"></script>
+</body>
+</html>

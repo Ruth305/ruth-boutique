@@ -1,0 +1,54 @@
+/* Couleurs du mode clair */
+:root {
+  --fond: #fbf0f1;
+  --carte: #ffffff;
+  --texte: #3b1620;
+  --accent: #7a1f38;
+  --sur-accent: #ffffff;
+  --champagne: #c9a86a;
+}
+/* Couleurs du mode sombre */
+:root[data-theme="sombre"] {
+  --fond: #24101a;
+  --carte: #35192a;
+  --texte: #f8e8ea;
+  --accent: #e3b7bf;
+  --sur-accent: #2a0f19;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--fond); color: var(--texte); font-family: "Nunito Sans", sans-serif; line-height: 1.6; }
+h1, h2, h3, .marque { font-family: "Fraunces", serif; line-height: 1.2; }
+a { color: var(--accent); }
+
+.entete, main, footer { max-width: 1050px; margin: auto; padding: 1rem; }
+.entete { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--champagne); }
+.marque { font-size: 1.3rem; text-decoration: none; }
+nav { display: flex; gap: 1rem; }
+button, .bouton { background: var(--accent); color: var(--sur-accent); border: 0; border-radius: 2rem; padding: .6rem 1.2rem; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-block; }
+
+.accueil { display: grid; grid-template-columns: 3fr 2fr; gap: 2rem; align-items: center; padding: 2rem 0 3rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 1rem; }
+.accueil p { margin-bottom: 1.5rem; }
+
+/* La photo principale a une forme d'arche, comme une vitrine */
+.arche, .photo { display: grid; place-items: center; background: var(--carte); border: 2px solid var(--champagne); overflow: hidden; }
+.arche { aspect-ratio: 3 / 4; border-radius: 999px 999px 8px 8px; }
+.photo { aspect-ratio: 1; border-radius: 8px; }
+.arche img, .photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+footer { margin-top: 2rem; border-top: 2px solid var(--champagne); }
+
+/* Téléphone */
+@media (max-width: 650px) {
+  .accueil { grid-template-columns: 1fr; }
+}
+
+nav, .filtres { flex-wrap: wrap; }
+h1, h2 { margin: 1rem 0; }
+form { display: grid; gap: .7rem; max-width: 500px; margin: 1rem 0; }
+[hidden] { display: none; }
+input, select, textarea { font: inherit; padding: .6rem; border: 1px solid var(--champagne); border-radius: 6px; background: var(--carte); color: var(--texte); }
+.filtres { display: flex; gap: .7rem; }
+.ligne { background: var(--carte); padding: .8rem; margin-bottom: .5rem; border-radius: 6px; }
+.ligne button { margin-left: .5rem; }

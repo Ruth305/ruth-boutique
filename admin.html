@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administration | Ruth Accessoires et Boutiques</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Administration</h1><form id="connexion"><input name="email" type="email" placeholder="E-mail" required><input name="password" type="password" placeholder="Mot de passe" required><button>Se connecter</button></form>
+<div id="espace" hidden><button id="sortir">Se déconnecter</button><form id="produit"><h2>Ajouter ou modifier un produit</h2><input type="hidden" name="id"><input name="nom" placeholder="Nom" required><input name="categorie" placeholder="Catégorie" required><input name="prix" type="number" min="1" placeholder="Prix en HTG" required><textarea name="description" placeholder="Description"></textarea><label>Photo <input name="photo" type="file" accept="image/*"></label><button>Enregistrer</button></form>
+<h2>Produits</h2><div id="produits"></div><h2>Commandes</h2><div id="commandes"></div></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script src="js/config.js"></script><script src="js/commun.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
